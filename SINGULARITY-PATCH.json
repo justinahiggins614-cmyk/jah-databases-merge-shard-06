@@ -1,0 +1,516 @@
+{
+ "patch": "wave6-shard05",
+ "apply_to": "https://justinahiggins614-cmyk.github.io/technological-singularity-2-0/",
+ "state": "ready; apply to Singularity registry/brain/router/tools/api/llms/SW and live /links/; call-test after apply",
+ "hub": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/",
+ "registry": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/registry.json",
+ "sets": 42,
+ "databases": 84,
+ "stored_records": 1680,
+ "entries": [
+  {
+   "slug": "all-types-2261-wifi-nac-posture-simulator",
+   "name": "Wifi Nac Posture Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2261-wifi-nac-posture-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2261-wifi-nac-posture-simulator-signature",
+   "name": "Wifi Nac Posture Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2261-wifi-nac-posture-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2262-wifi-8021x-mab-simulator",
+   "name": "Wifi 8021X Mab Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2262-wifi-8021x-mab-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2262-wifi-8021x-mab-simulator-signature",
+   "name": "Wifi 8021X Mab Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2262-wifi-8021x-mab-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2263-wifi-mac-authentication-simulator",
+   "name": "Wifi Mac Authentication Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2263-wifi-mac-authentication-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2263-wifi-mac-authentication-simulator-signature",
+   "name": "Wifi Mac Authentication Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2263-wifi-mac-authentication-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2264-wifi-guest-vlan-simulator",
+   "name": "Wifi Guest Vlan Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2264-wifi-guest-vlan-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2264-wifi-guest-vlan-simulator-signature",
+   "name": "Wifi Guest Vlan Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2264-wifi-guest-vlan-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2265-wifi-auth-fail-vlan-simulator",
+   "name": "Wifi Auth Fail Vlan Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2265-wifi-auth-fail-vlan-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2265-wifi-auth-fail-vlan-simulator-signature",
+   "name": "Wifi Auth Fail Vlan Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2265-wifi-auth-fail-vlan-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2266-wifi-critical-vlan-simulator",
+   "name": "Wifi Critical Vlan Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2266-wifi-critical-vlan-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2266-wifi-critical-vlan-simulator-signature",
+   "name": "Wifi Critical Vlan Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2266-wifi-critical-vlan-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2267-wifi-dynamic-vlan-simulator",
+   "name": "Wifi Dynamic Vlan Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2267-wifi-dynamic-vlan-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2267-wifi-dynamic-vlan-simulator-signature",
+   "name": "Wifi Dynamic Vlan Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2267-wifi-dynamic-vlan-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2268-wifi-dynamic-acl-simulator",
+   "name": "Wifi Dynamic Acl Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2268-wifi-dynamic-acl-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2268-wifi-dynamic-acl-simulator-signature",
+   "name": "Wifi Dynamic Acl Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2268-wifi-dynamic-acl-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2269-wifi-downloadable-acl-simulator",
+   "name": "Wifi Downloadable Acl Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2269-wifi-downloadable-acl-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2269-wifi-downloadable-acl-simulator-signature",
+   "name": "Wifi Downloadable Acl Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2269-wifi-downloadable-acl-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2270-wifi-downloadable-user-role-simulator",
+   "name": "Wifi Downloadable User Role Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2270-wifi-downloadable-user-role-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2270-wifi-downloadable-user-role-simulator-signature",
+   "name": "Wifi Downloadable User Role Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2270-wifi-downloadable-user-role-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2271-wifi-user-role-simulator",
+   "name": "Wifi User Role Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2271-wifi-user-role-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2271-wifi-user-role-simulator-signature",
+   "name": "Wifi User Role Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2271-wifi-user-role-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2272-wifi-captive-portal-simulator",
+   "name": "Wifi Captive Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2272-wifi-captive-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2272-wifi-captive-portal-simulator-signature",
+   "name": "Wifi Captive Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2272-wifi-captive-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2273-wifi-web-authentication-simulator",
+   "name": "Wifi Web Authentication Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2273-wifi-web-authentication-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2273-wifi-web-authentication-simulator-signature",
+   "name": "Wifi Web Authentication Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2273-wifi-web-authentication-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2274-wifi-redirect-acl-simulator",
+   "name": "Wifi Redirect Acl Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2274-wifi-redirect-acl-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2274-wifi-redirect-acl-simulator-signature",
+   "name": "Wifi Redirect Acl Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2274-wifi-redirect-acl-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2275-wifi-pre-auth-acl-simulator",
+   "name": "Wifi Pre Auth Acl Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2275-wifi-pre-auth-acl-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2275-wifi-pre-auth-acl-simulator-signature",
+   "name": "Wifi Pre Auth Acl Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2275-wifi-pre-auth-acl-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2276-wifi-walled-garden-simulator",
+   "name": "Wifi Walled Garden Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2276-wifi-walled-garden-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2276-wifi-walled-garden-simulator-signature",
+   "name": "Wifi Walled Garden Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2276-wifi-walled-garden-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2277-wifi-external-captive-portal-simulator",
+   "name": "Wifi External Captive Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2277-wifi-external-captive-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2277-wifi-external-captive-portal-simulator-signature",
+   "name": "Wifi External Captive Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2277-wifi-external-captive-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2278-wifi-internal-captive-portal-simulator",
+   "name": "Wifi Internal Captive Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2278-wifi-internal-captive-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2278-wifi-internal-captive-portal-simulator-signature",
+   "name": "Wifi Internal Captive Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2278-wifi-internal-captive-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2279-wifi-splash-page-simulator",
+   "name": "Wifi Splash Page Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2279-wifi-splash-page-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2279-wifi-splash-page-simulator-signature",
+   "name": "Wifi Splash Page Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2279-wifi-splash-page-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2280-wifi-click-through-portal-simulator",
+   "name": "Wifi Click Through Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2280-wifi-click-through-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2280-wifi-click-through-portal-simulator-signature",
+   "name": "Wifi Click Through Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2280-wifi-click-through-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2281-wifi-sms-portal-simulator",
+   "name": "Wifi Sms Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2281-wifi-sms-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2281-wifi-sms-portal-simulator-signature",
+   "name": "Wifi Sms Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2281-wifi-sms-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2282-wifi-email-portal-simulator",
+   "name": "Wifi Email Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2282-wifi-email-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2282-wifi-email-portal-simulator-signature",
+   "name": "Wifi Email Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2282-wifi-email-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2283-wifi-voucher-portal-simulator",
+   "name": "Wifi Voucher Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2283-wifi-voucher-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2283-wifi-voucher-portal-simulator-signature",
+   "name": "Wifi Voucher Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2283-wifi-voucher-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2284-wifi-social-login-portal-simulator",
+   "name": "Wifi Social Login Portal Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2284-wifi-social-login-portal-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2284-wifi-social-login-portal-simulator-signature",
+   "name": "Wifi Social Login Portal Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2284-wifi-social-login-portal-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2285-wifi-ppsk-simulator",
+   "name": "Wifi Ppsk Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2285-wifi-ppsk-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2285-wifi-ppsk-simulator-signature",
+   "name": "Wifi Ppsk Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2285-wifi-ppsk-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2286-wifi-ipsk-simulator",
+   "name": "Wifi Ipsk Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2286-wifi-ipsk-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2286-wifi-ipsk-simulator-signature",
+   "name": "Wifi Ipsk Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2286-wifi-ipsk-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2287-wifi-mac-filtering-simulator",
+   "name": "Wifi Mac Filtering Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2287-wifi-mac-filtering-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2287-wifi-mac-filtering-simulator-signature",
+   "name": "Wifi Mac Filtering Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2287-wifi-mac-filtering-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2288-wifi-mac-allowlist-simulator",
+   "name": "Wifi Mac Allowlist Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2288-wifi-mac-allowlist-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2288-wifi-mac-allowlist-simulator-signature",
+   "name": "Wifi Mac Allowlist Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2288-wifi-mac-allowlist-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2289-wifi-mac-denylist-simulator",
+   "name": "Wifi Mac Denylist Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2289-wifi-mac-denylist-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2289-wifi-mac-denylist-simulator-signature",
+   "name": "Wifi Mac Denylist Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2289-wifi-mac-denylist-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2290-wifi-rogue-ap-detection-simulator",
+   "name": "Wifi Rogue Ap Detection Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2290-wifi-rogue-ap-detection-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2290-wifi-rogue-ap-detection-simulator-signature",
+   "name": "Wifi Rogue Ap Detection Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2290-wifi-rogue-ap-detection-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2291-wifi-wips-simulator",
+   "name": "Wifi Wips Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2291-wifi-wips-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2291-wifi-wips-simulator-signature",
+   "name": "Wifi Wips Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2291-wifi-wips-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2292-wifi-wids-simulator",
+   "name": "Wifi Wids Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2292-wifi-wids-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2292-wifi-wids-simulator-signature",
+   "name": "Wifi Wids Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2292-wifi-wids-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2293-wifi-wireless-ips-simulator",
+   "name": "Wifi Wireless Ips Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2293-wifi-wireless-ips-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2293-wifi-wireless-ips-simulator-signature",
+   "name": "Wifi Wireless Ips Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2293-wifi-wireless-ips-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2294-wifi-wireless-ids-simulator",
+   "name": "Wifi Wireless Ids Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2294-wifi-wireless-ids-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2294-wifi-wireless-ids-simulator-signature",
+   "name": "Wifi Wireless Ids Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2294-wifi-wireless-ids-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2295-wifi-deauth-detection-simulator",
+   "name": "Wifi Deauth Detection Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2295-wifi-deauth-detection-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2295-wifi-deauth-detection-simulator-signature",
+   "name": "Wifi Deauth Detection Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2295-wifi-deauth-detection-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2296-wifi-evil-twin-detection-simulator",
+   "name": "Wifi Evil Twin Detection Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2296-wifi-evil-twin-detection-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2296-wifi-evil-twin-detection-simulator-signature",
+   "name": "Wifi Evil Twin Detection Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2296-wifi-evil-twin-detection-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2297-wifi-honeypot-ssid-detection-simulator",
+   "name": "Wifi Honeypot Ssid Detection Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2297-wifi-honeypot-ssid-detection-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2297-wifi-honeypot-ssid-detection-simulator-signature",
+   "name": "Wifi Honeypot Ssid Detection Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2297-wifi-honeypot-ssid-detection-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2298-wifi-client-isolation-simulator",
+   "name": "Wifi Client Isolation Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2298-wifi-client-isolation-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2298-wifi-client-isolation-simulator-signature",
+   "name": "Wifi Client Isolation Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2298-wifi-client-isolation-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2299-wifi-peer-to-peer-blocking-simulator",
+   "name": "Wifi Peer To Peer Blocking Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2299-wifi-peer-to-peer-blocking-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2299-wifi-peer-to-peer-blocking-simulator-signature",
+   "name": "Wifi Peer To Peer Blocking Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2299-wifi-peer-to-peer-blocking-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2300-wifi-multicast-filtering-simulator",
+   "name": "Wifi Multicast Filtering Simulator public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2300-wifi-multicast-filtering-simulator/",
+   "package": "all-types"
+  },
+  {
+   "slug": "all-types-2300-wifi-multicast-filtering-simulator-signature",
+   "name": "Wifi Multicast Filtering Simulator Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2300-wifi-multicast-filtering-simulator-signature/",
+   "package": "all-types"
+  },
+  {
+   "slug": "mind-blowing-geographic-literacy-map-reading-lab",
+   "name": "Geographic Literacy Map Reading Lab public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/mind-blowing-geographic-literacy-map-reading-lab/",
+   "package": "mind-blowing"
+  },
+  {
+   "slug": "mind-blowing-geographic-literacy-map-reading-lab-signature",
+   "name": "Geographic Literacy Map Reading Lab Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/mind-blowing-geographic-literacy-map-reading-lab-signature/",
+   "package": "mind-blowing"
+  },
+  {
+   "slug": "mind-blowing-economic-literacy-money-systems-lab",
+   "name": "Economic Literacy Money Systems Lab public Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/mind-blowing-economic-literacy-money-systems-lab/",
+   "package": "mind-blowing"
+  },
+  {
+   "slug": "mind-blowing-economic-literacy-money-systems-lab-signature",
+   "name": "Economic Literacy Money Systems Lab Signature Database",
+   "url": "https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/mind-blowing-economic-literacy-money-systems-lab-signature/",
+   "package": "mind-blowing"
+  }
+ ]
+}

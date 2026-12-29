@@ -1,0 +1,24 @@
+Wifi Mac Denylist Simulator — public database
+20 stored records
+Wi-Fi MAC Denylist Simulator - definition and scope
+Wi-Fi MAC Denylist Simulator - inputs and outputs
+Wi-Fi MAC Denylist Simulator - core algorithm
+Wi-Fi MAC Denylist Simulator - data structures
+Wi-Fi MAC Denylist Simulator - interfaces and protocols
+Wi-Fi MAC Denylist Simulator - deterministic test
+Wi-Fi MAC Denylist Simulator - works-or-not criterion
+Wi-Fi MAC Denylist Simulator - substitute simulator
+Wi-Fi MAC Denylist Simulator - benchmark against plain baseline
+Wi-Fi MAC Denylist Simulator - failure modes
+Wi-Fi MAC Denylist Simulator - safety and boundaries
+Wi-Fi MAC Denylist Simulator - accessibility plain version
+Wi-Fi MAC Denylist Simulator - privacy design
+Wi-Fi MAC Denylist Simulator - provenance and Signature ID
+Wi-Fi MAC Denylist Simulator - generator option space
+Wi-Fi MAC Denylist Simulator - website and AI behavior
+Wi-Fi MAC Denylist Simulator - calculator design
+Wi-Fi MAC Denylist Simulator - patent/spec draft points
+Wi-Fi MAC Denylist Simulator - gap evidence in manifest
+Wi-Fi MAC Denylist Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

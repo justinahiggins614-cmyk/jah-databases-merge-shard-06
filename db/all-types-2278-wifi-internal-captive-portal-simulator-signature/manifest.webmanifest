@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Internal Captive Portal Simulator Signature",
+ "short_name": "all-types-2278-wifi-internal-captive-por",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

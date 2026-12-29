@@ -1,0 +1,24 @@
+Wifi Ppsk Simulator — public database
+20 stored records
+Wi-Fi PPSK Simulator - definition and scope
+Wi-Fi PPSK Simulator - inputs and outputs
+Wi-Fi PPSK Simulator - core algorithm
+Wi-Fi PPSK Simulator - data structures
+Wi-Fi PPSK Simulator - interfaces and protocols
+Wi-Fi PPSK Simulator - deterministic test
+Wi-Fi PPSK Simulator - works-or-not criterion
+Wi-Fi PPSK Simulator - substitute simulator
+Wi-Fi PPSK Simulator - benchmark against plain baseline
+Wi-Fi PPSK Simulator - failure modes
+Wi-Fi PPSK Simulator - safety and boundaries
+Wi-Fi PPSK Simulator - accessibility plain version
+Wi-Fi PPSK Simulator - privacy design
+Wi-Fi PPSK Simulator - provenance and Signature ID
+Wi-Fi PPSK Simulator - generator option space
+Wi-Fi PPSK Simulator - website and AI behavior
+Wi-Fi PPSK Simulator - calculator design
+Wi-Fi PPSK Simulator - patent/spec draft points
+Wi-Fi PPSK Simulator - gap evidence in manifest
+Wi-Fi PPSK Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

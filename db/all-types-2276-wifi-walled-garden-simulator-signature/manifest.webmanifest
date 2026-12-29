@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Walled Garden Simulator Signature",
+ "short_name": "all-types-2276-wifi-walled-garden-simula",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

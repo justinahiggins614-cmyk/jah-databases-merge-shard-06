@@ -1,0 +1,24 @@
+Wifi Click Through Portal Simulator — public database
+20 stored records
+Wi-Fi Click-Through Portal Simulator - definition and scope
+Wi-Fi Click-Through Portal Simulator - inputs and outputs
+Wi-Fi Click-Through Portal Simulator - core algorithm
+Wi-Fi Click-Through Portal Simulator - data structures
+Wi-Fi Click-Through Portal Simulator - interfaces and protocols
+Wi-Fi Click-Through Portal Simulator - deterministic test
+Wi-Fi Click-Through Portal Simulator - works-or-not criterion
+Wi-Fi Click-Through Portal Simulator - substitute simulator
+Wi-Fi Click-Through Portal Simulator - benchmark against plain baseline
+Wi-Fi Click-Through Portal Simulator - failure modes
+Wi-Fi Click-Through Portal Simulator - safety and boundaries
+Wi-Fi Click-Through Portal Simulator - accessibility plain version
+Wi-Fi Click-Through Portal Simulator - privacy design
+Wi-Fi Click-Through Portal Simulator - provenance and Signature ID
+Wi-Fi Click-Through Portal Simulator - generator option space
+Wi-Fi Click-Through Portal Simulator - website and AI behavior
+Wi-Fi Click-Through Portal Simulator - calculator design
+Wi-Fi Click-Through Portal Simulator - patent/spec draft points
+Wi-Fi Click-Through Portal Simulator - gap evidence in manifest
+Wi-Fi Click-Through Portal Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

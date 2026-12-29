@@ -1,0 +1,24 @@
+Wifi Multicast Filtering Simulator — Signature database
+20 stored records
+Wi-Fi Multicast Filtering Simulator - definition and scope
+Wi-Fi Multicast Filtering Simulator - inputs and outputs
+Wi-Fi Multicast Filtering Simulator - core algorithm
+Wi-Fi Multicast Filtering Simulator - data structures
+Wi-Fi Multicast Filtering Simulator - interfaces and protocols
+Wi-Fi Multicast Filtering Simulator - deterministic test
+Wi-Fi Multicast Filtering Simulator - works-or-not criterion
+Wi-Fi Multicast Filtering Simulator - substitute simulator
+Wi-Fi Multicast Filtering Simulator - benchmark against plain baseline
+Wi-Fi Multicast Filtering Simulator - failure modes
+Wi-Fi Multicast Filtering Simulator - safety and boundaries
+Wi-Fi Multicast Filtering Simulator - accessibility plain version
+Wi-Fi Multicast Filtering Simulator - privacy design
+Wi-Fi Multicast Filtering Simulator - provenance and Signature ID
+Wi-Fi Multicast Filtering Simulator - generator option space
+Wi-Fi Multicast Filtering Simulator - website and AI behavior
+Wi-Fi Multicast Filtering Simulator - calculator design
+Wi-Fi Multicast Filtering Simulator - patent/spec draft points
+Wi-Fi Multicast Filtering Simulator - gap evidence in manifest
+Wi-Fi Multicast Filtering Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

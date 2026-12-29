@@ -1,0 +1,24 @@
+Wifi Social Login Portal Simulator — public database
+20 stored records
+Wi-Fi Social Login Portal Simulator - definition and scope
+Wi-Fi Social Login Portal Simulator - inputs and outputs
+Wi-Fi Social Login Portal Simulator - core algorithm
+Wi-Fi Social Login Portal Simulator - data structures
+Wi-Fi Social Login Portal Simulator - interfaces and protocols
+Wi-Fi Social Login Portal Simulator - deterministic test
+Wi-Fi Social Login Portal Simulator - works-or-not criterion
+Wi-Fi Social Login Portal Simulator - substitute simulator
+Wi-Fi Social Login Portal Simulator - benchmark against plain baseline
+Wi-Fi Social Login Portal Simulator - failure modes
+Wi-Fi Social Login Portal Simulator - safety and boundaries
+Wi-Fi Social Login Portal Simulator - accessibility plain version
+Wi-Fi Social Login Portal Simulator - privacy design
+Wi-Fi Social Login Portal Simulator - provenance and Signature ID
+Wi-Fi Social Login Portal Simulator - generator option space
+Wi-Fi Social Login Portal Simulator - website and AI behavior
+Wi-Fi Social Login Portal Simulator - calculator design
+Wi-Fi Social Login Portal Simulator - patent/spec draft points
+Wi-Fi Social Login Portal Simulator - gap evidence in manifest
+Wi-Fi Social Login Portal Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

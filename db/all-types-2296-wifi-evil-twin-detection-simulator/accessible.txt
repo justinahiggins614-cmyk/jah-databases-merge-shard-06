@@ -1,0 +1,24 @@
+Wifi Evil Twin Detection Simulator — public database
+20 stored records
+Wi-Fi Evil Twin Detection Simulator - definition and scope
+Wi-Fi Evil Twin Detection Simulator - inputs and outputs
+Wi-Fi Evil Twin Detection Simulator - core algorithm
+Wi-Fi Evil Twin Detection Simulator - data structures
+Wi-Fi Evil Twin Detection Simulator - interfaces and protocols
+Wi-Fi Evil Twin Detection Simulator - deterministic test
+Wi-Fi Evil Twin Detection Simulator - works-or-not criterion
+Wi-Fi Evil Twin Detection Simulator - substitute simulator
+Wi-Fi Evil Twin Detection Simulator - benchmark against plain baseline
+Wi-Fi Evil Twin Detection Simulator - failure modes
+Wi-Fi Evil Twin Detection Simulator - safety and boundaries
+Wi-Fi Evil Twin Detection Simulator - accessibility plain version
+Wi-Fi Evil Twin Detection Simulator - privacy design
+Wi-Fi Evil Twin Detection Simulator - provenance and Signature ID
+Wi-Fi Evil Twin Detection Simulator - generator option space
+Wi-Fi Evil Twin Detection Simulator - website and AI behavior
+Wi-Fi Evil Twin Detection Simulator - calculator design
+Wi-Fi Evil Twin Detection Simulator - patent/spec draft points
+Wi-Fi Evil Twin Detection Simulator - gap evidence in manifest
+Wi-Fi Evil Twin Detection Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

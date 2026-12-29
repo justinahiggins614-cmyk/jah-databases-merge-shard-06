@@ -1,0 +1,24 @@
+Wifi User Role Simulator — public database
+20 stored records
+Wi-Fi User Role Simulator - definition and scope
+Wi-Fi User Role Simulator - inputs and outputs
+Wi-Fi User Role Simulator - core algorithm
+Wi-Fi User Role Simulator - data structures
+Wi-Fi User Role Simulator - interfaces and protocols
+Wi-Fi User Role Simulator - deterministic test
+Wi-Fi User Role Simulator - works-or-not criterion
+Wi-Fi User Role Simulator - substitute simulator
+Wi-Fi User Role Simulator - benchmark against plain baseline
+Wi-Fi User Role Simulator - failure modes
+Wi-Fi User Role Simulator - safety and boundaries
+Wi-Fi User Role Simulator - accessibility plain version
+Wi-Fi User Role Simulator - privacy design
+Wi-Fi User Role Simulator - provenance and Signature ID
+Wi-Fi User Role Simulator - generator option space
+Wi-Fi User Role Simulator - website and AI behavior
+Wi-Fi User Role Simulator - calculator design
+Wi-Fi User Role Simulator - patent/spec draft points
+Wi-Fi User Role Simulator - gap evidence in manifest
+Wi-Fi User Role Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,24 @@
+Wifi Mac Allowlist Simulator — Signature database
+20 stored records
+Wi-Fi MAC Allowlist Simulator - definition and scope
+Wi-Fi MAC Allowlist Simulator - inputs and outputs
+Wi-Fi MAC Allowlist Simulator - core algorithm
+Wi-Fi MAC Allowlist Simulator - data structures
+Wi-Fi MAC Allowlist Simulator - interfaces and protocols
+Wi-Fi MAC Allowlist Simulator - deterministic test
+Wi-Fi MAC Allowlist Simulator - works-or-not criterion
+Wi-Fi MAC Allowlist Simulator - substitute simulator
+Wi-Fi MAC Allowlist Simulator - benchmark against plain baseline
+Wi-Fi MAC Allowlist Simulator - failure modes
+Wi-Fi MAC Allowlist Simulator - safety and boundaries
+Wi-Fi MAC Allowlist Simulator - accessibility plain version
+Wi-Fi MAC Allowlist Simulator - privacy design
+Wi-Fi MAC Allowlist Simulator - provenance and Signature ID
+Wi-Fi MAC Allowlist Simulator - generator option space
+Wi-Fi MAC Allowlist Simulator - website and AI behavior
+Wi-Fi MAC Allowlist Simulator - calculator design
+Wi-Fi MAC Allowlist Simulator - patent/spec draft points
+Wi-Fi MAC Allowlist Simulator - gap evidence in manifest
+Wi-Fi MAC Allowlist Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

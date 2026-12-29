@@ -1,0 +1,24 @@
+Wifi Mac Authentication Simulator — public database
+20 stored records
+Wi-Fi MAC Authentication Simulator - definition and scope
+Wi-Fi MAC Authentication Simulator - inputs and outputs
+Wi-Fi MAC Authentication Simulator - core algorithm
+Wi-Fi MAC Authentication Simulator - data structures
+Wi-Fi MAC Authentication Simulator - interfaces and protocols
+Wi-Fi MAC Authentication Simulator - deterministic test
+Wi-Fi MAC Authentication Simulator - works-or-not criterion
+Wi-Fi MAC Authentication Simulator - substitute simulator
+Wi-Fi MAC Authentication Simulator - benchmark against plain baseline
+Wi-Fi MAC Authentication Simulator - failure modes
+Wi-Fi MAC Authentication Simulator - safety and boundaries
+Wi-Fi MAC Authentication Simulator - accessibility plain version
+Wi-Fi MAC Authentication Simulator - privacy design
+Wi-Fi MAC Authentication Simulator - provenance and Signature ID
+Wi-Fi MAC Authentication Simulator - generator option space
+Wi-Fi MAC Authentication Simulator - website and AI behavior
+Wi-Fi MAC Authentication Simulator - calculator design
+Wi-Fi MAC Authentication Simulator - patent/spec draft points
+Wi-Fi MAC Authentication Simulator - gap evidence in manifest
+Wi-Fi MAC Authentication Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

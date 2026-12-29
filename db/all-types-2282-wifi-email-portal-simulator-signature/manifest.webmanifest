@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Email Portal Simulator Signature",
+ "short_name": "all-types-2282-wifi-email-portal-simulat",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

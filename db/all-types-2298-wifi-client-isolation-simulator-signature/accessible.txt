@@ -1,0 +1,24 @@
+Wifi Client Isolation Simulator — Signature database
+20 stored records
+Wi-Fi Client Isolation Simulator - definition and scope
+Wi-Fi Client Isolation Simulator - inputs and outputs
+Wi-Fi Client Isolation Simulator - core algorithm
+Wi-Fi Client Isolation Simulator - data structures
+Wi-Fi Client Isolation Simulator - interfaces and protocols
+Wi-Fi Client Isolation Simulator - deterministic test
+Wi-Fi Client Isolation Simulator - works-or-not criterion
+Wi-Fi Client Isolation Simulator - substitute simulator
+Wi-Fi Client Isolation Simulator - benchmark against plain baseline
+Wi-Fi Client Isolation Simulator - failure modes
+Wi-Fi Client Isolation Simulator - safety and boundaries
+Wi-Fi Client Isolation Simulator - accessibility plain version
+Wi-Fi Client Isolation Simulator - privacy design
+Wi-Fi Client Isolation Simulator - provenance and Signature ID
+Wi-Fi Client Isolation Simulator - generator option space
+Wi-Fi Client Isolation Simulator - website and AI behavior
+Wi-Fi Client Isolation Simulator - calculator design
+Wi-Fi Client Isolation Simulator - patent/spec draft points
+Wi-Fi Client Isolation Simulator - gap evidence in manifest
+Wi-Fi Client Isolation Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

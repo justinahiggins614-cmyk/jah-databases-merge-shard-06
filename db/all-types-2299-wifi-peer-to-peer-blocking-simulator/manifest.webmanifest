@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Peer To Peer Blocking Simulator public",
+ "short_name": "all-types-2299-wifi-peer-to-peer-blockin",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

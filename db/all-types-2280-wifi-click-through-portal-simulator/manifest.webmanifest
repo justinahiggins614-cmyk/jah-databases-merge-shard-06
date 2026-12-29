@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Click Through Portal Simulator public",
+ "short_name": "all-types-2280-wifi-click-through-portal",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

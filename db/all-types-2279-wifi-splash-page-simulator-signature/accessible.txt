@@ -1,0 +1,24 @@
+Wifi Splash Page Simulator — Signature database
+20 stored records
+Wi-Fi Splash Page Simulator - definition and scope
+Wi-Fi Splash Page Simulator - inputs and outputs
+Wi-Fi Splash Page Simulator - core algorithm
+Wi-Fi Splash Page Simulator - data structures
+Wi-Fi Splash Page Simulator - interfaces and protocols
+Wi-Fi Splash Page Simulator - deterministic test
+Wi-Fi Splash Page Simulator - works-or-not criterion
+Wi-Fi Splash Page Simulator - substitute simulator
+Wi-Fi Splash Page Simulator - benchmark against plain baseline
+Wi-Fi Splash Page Simulator - failure modes
+Wi-Fi Splash Page Simulator - safety and boundaries
+Wi-Fi Splash Page Simulator - accessibility plain version
+Wi-Fi Splash Page Simulator - privacy design
+Wi-Fi Splash Page Simulator - provenance and Signature ID
+Wi-Fi Splash Page Simulator - generator option space
+Wi-Fi Splash Page Simulator - website and AI behavior
+Wi-Fi Splash Page Simulator - calculator design
+Wi-Fi Splash Page Simulator - patent/spec draft points
+Wi-Fi Splash Page Simulator - gap evidence in manifest
+Wi-Fi Splash Page Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

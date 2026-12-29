@@ -1,0 +1,24 @@
+Wifi Mac Filtering Simulator — public database
+20 stored records
+Wi-Fi MAC Filtering Simulator - definition and scope
+Wi-Fi MAC Filtering Simulator - inputs and outputs
+Wi-Fi MAC Filtering Simulator - core algorithm
+Wi-Fi MAC Filtering Simulator - data structures
+Wi-Fi MAC Filtering Simulator - interfaces and protocols
+Wi-Fi MAC Filtering Simulator - deterministic test
+Wi-Fi MAC Filtering Simulator - works-or-not criterion
+Wi-Fi MAC Filtering Simulator - substitute simulator
+Wi-Fi MAC Filtering Simulator - benchmark against plain baseline
+Wi-Fi MAC Filtering Simulator - failure modes
+Wi-Fi MAC Filtering Simulator - safety and boundaries
+Wi-Fi MAC Filtering Simulator - accessibility plain version
+Wi-Fi MAC Filtering Simulator - privacy design
+Wi-Fi MAC Filtering Simulator - provenance and Signature ID
+Wi-Fi MAC Filtering Simulator - generator option space
+Wi-Fi MAC Filtering Simulator - website and AI behavior
+Wi-Fi MAC Filtering Simulator - calculator design
+Wi-Fi MAC Filtering Simulator - patent/spec draft points
+Wi-Fi MAC Filtering Simulator - gap evidence in manifest
+Wi-Fi MAC Filtering Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

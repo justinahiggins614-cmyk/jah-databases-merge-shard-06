@@ -1,0 +1,24 @@
+Wifi External Captive Portal Simulator — public database
+20 stored records
+Wi-Fi External Captive Portal Simulator - definition and scope
+Wi-Fi External Captive Portal Simulator - inputs and outputs
+Wi-Fi External Captive Portal Simulator - core algorithm
+Wi-Fi External Captive Portal Simulator - data structures
+Wi-Fi External Captive Portal Simulator - interfaces and protocols
+Wi-Fi External Captive Portal Simulator - deterministic test
+Wi-Fi External Captive Portal Simulator - works-or-not criterion
+Wi-Fi External Captive Portal Simulator - substitute simulator
+Wi-Fi External Captive Portal Simulator - benchmark against plain baseline
+Wi-Fi External Captive Portal Simulator - failure modes
+Wi-Fi External Captive Portal Simulator - safety and boundaries
+Wi-Fi External Captive Portal Simulator - accessibility plain version
+Wi-Fi External Captive Portal Simulator - privacy design
+Wi-Fi External Captive Portal Simulator - provenance and Signature ID
+Wi-Fi External Captive Portal Simulator - generator option space
+Wi-Fi External Captive Portal Simulator - website and AI behavior
+Wi-Fi External Captive Portal Simulator - calculator design
+Wi-Fi External Captive Portal Simulator - patent/spec draft points
+Wi-Fi External Captive Portal Simulator - gap evidence in manifest
+Wi-Fi External Captive Portal Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

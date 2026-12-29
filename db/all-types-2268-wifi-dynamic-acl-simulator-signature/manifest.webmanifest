@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Dynamic Acl Simulator Signature",
+ "short_name": "all-types-2268-wifi-dynamic-acl-simulato",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

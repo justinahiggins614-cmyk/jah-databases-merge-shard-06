@@ -1,0 +1,24 @@
+Wifi Web Authentication Simulator — public database
+20 stored records
+Wi-Fi Web Authentication Simulator - definition and scope
+Wi-Fi Web Authentication Simulator - inputs and outputs
+Wi-Fi Web Authentication Simulator - core algorithm
+Wi-Fi Web Authentication Simulator - data structures
+Wi-Fi Web Authentication Simulator - interfaces and protocols
+Wi-Fi Web Authentication Simulator - deterministic test
+Wi-Fi Web Authentication Simulator - works-or-not criterion
+Wi-Fi Web Authentication Simulator - substitute simulator
+Wi-Fi Web Authentication Simulator - benchmark against plain baseline
+Wi-Fi Web Authentication Simulator - failure modes
+Wi-Fi Web Authentication Simulator - safety and boundaries
+Wi-Fi Web Authentication Simulator - accessibility plain version
+Wi-Fi Web Authentication Simulator - privacy design
+Wi-Fi Web Authentication Simulator - provenance and Signature ID
+Wi-Fi Web Authentication Simulator - generator option space
+Wi-Fi Web Authentication Simulator - website and AI behavior
+Wi-Fi Web Authentication Simulator - calculator design
+Wi-Fi Web Authentication Simulator - patent/spec draft points
+Wi-Fi Web Authentication Simulator - gap evidence in manifest
+Wi-Fi Web Authentication Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

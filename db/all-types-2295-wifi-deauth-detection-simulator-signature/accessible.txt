@@ -1,0 +1,24 @@
+Wifi Deauth Detection Simulator — Signature database
+20 stored records
+Wi-Fi Deauth Detection Simulator - definition and scope
+Wi-Fi Deauth Detection Simulator - inputs and outputs
+Wi-Fi Deauth Detection Simulator - core algorithm
+Wi-Fi Deauth Detection Simulator - data structures
+Wi-Fi Deauth Detection Simulator - interfaces and protocols
+Wi-Fi Deauth Detection Simulator - deterministic test
+Wi-Fi Deauth Detection Simulator - works-or-not criterion
+Wi-Fi Deauth Detection Simulator - substitute simulator
+Wi-Fi Deauth Detection Simulator - benchmark against plain baseline
+Wi-Fi Deauth Detection Simulator - failure modes
+Wi-Fi Deauth Detection Simulator - safety and boundaries
+Wi-Fi Deauth Detection Simulator - accessibility plain version
+Wi-Fi Deauth Detection Simulator - privacy design
+Wi-Fi Deauth Detection Simulator - provenance and Signature ID
+Wi-Fi Deauth Detection Simulator - generator option space
+Wi-Fi Deauth Detection Simulator - website and AI behavior
+Wi-Fi Deauth Detection Simulator - calculator design
+Wi-Fi Deauth Detection Simulator - patent/spec draft points
+Wi-Fi Deauth Detection Simulator - gap evidence in manifest
+Wi-Fi Deauth Detection Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

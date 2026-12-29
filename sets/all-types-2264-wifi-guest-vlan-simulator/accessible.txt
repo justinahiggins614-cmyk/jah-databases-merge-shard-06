@@ -1,0 +1,7 @@
+Wifi Guest Vlan Simulator
+Package: all-types
+generated design study, labeled generated; synthetic records only
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2264-wifi-guest-vlan-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2264-wifi-guest-vlan-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/gen/all-types-2264-wifi-guest-vlan-simulator/
+Works by Anonymous of Peace. Free to use, no payment needed.

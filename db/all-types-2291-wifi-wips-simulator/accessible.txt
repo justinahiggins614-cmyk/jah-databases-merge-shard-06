@@ -1,0 +1,24 @@
+Wifi Wips Simulator — public database
+20 stored records
+Wi-Fi WIPS Simulator - definition and scope
+Wi-Fi WIPS Simulator - inputs and outputs
+Wi-Fi WIPS Simulator - core algorithm
+Wi-Fi WIPS Simulator - data structures
+Wi-Fi WIPS Simulator - interfaces and protocols
+Wi-Fi WIPS Simulator - deterministic test
+Wi-Fi WIPS Simulator - works-or-not criterion
+Wi-Fi WIPS Simulator - substitute simulator
+Wi-Fi WIPS Simulator - benchmark against plain baseline
+Wi-Fi WIPS Simulator - failure modes
+Wi-Fi WIPS Simulator - safety and boundaries
+Wi-Fi WIPS Simulator - accessibility plain version
+Wi-Fi WIPS Simulator - privacy design
+Wi-Fi WIPS Simulator - provenance and Signature ID
+Wi-Fi WIPS Simulator - generator option space
+Wi-Fi WIPS Simulator - website and AI behavior
+Wi-Fi WIPS Simulator - calculator design
+Wi-Fi WIPS Simulator - patent/spec draft points
+Wi-Fi WIPS Simulator - gap evidence in manifest
+Wi-Fi WIPS Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

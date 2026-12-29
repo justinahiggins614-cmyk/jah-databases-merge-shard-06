@@ -1,0 +1,24 @@
+Wifi Walled Garden Simulator — public database
+20 stored records
+Wi-Fi Walled Garden Simulator - definition and scope
+Wi-Fi Walled Garden Simulator - inputs and outputs
+Wi-Fi Walled Garden Simulator - core algorithm
+Wi-Fi Walled Garden Simulator - data structures
+Wi-Fi Walled Garden Simulator - interfaces and protocols
+Wi-Fi Walled Garden Simulator - deterministic test
+Wi-Fi Walled Garden Simulator - works-or-not criterion
+Wi-Fi Walled Garden Simulator - substitute simulator
+Wi-Fi Walled Garden Simulator - benchmark against plain baseline
+Wi-Fi Walled Garden Simulator - failure modes
+Wi-Fi Walled Garden Simulator - safety and boundaries
+Wi-Fi Walled Garden Simulator - accessibility plain version
+Wi-Fi Walled Garden Simulator - privacy design
+Wi-Fi Walled Garden Simulator - provenance and Signature ID
+Wi-Fi Walled Garden Simulator - generator option space
+Wi-Fi Walled Garden Simulator - website and AI behavior
+Wi-Fi Walled Garden Simulator - calculator design
+Wi-Fi Walled Garden Simulator - patent/spec draft points
+Wi-Fi Walled Garden Simulator - gap evidence in manifest
+Wi-Fi Walled Garden Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-000.json
+Works by Anonymous of Peace. Free to use, no payment needed.

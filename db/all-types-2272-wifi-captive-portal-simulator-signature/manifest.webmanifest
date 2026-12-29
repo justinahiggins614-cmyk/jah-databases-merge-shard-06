@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Captive Portal Simulator Signature",
+ "short_name": "all-types-2272-wifi-captive-portal-simul",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}

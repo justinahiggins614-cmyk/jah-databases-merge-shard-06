@@ -1,0 +1,24 @@
+Wifi Rogue Ap Detection Simulator — Signature database
+20 stored records
+Wi-Fi Rogue AP Detection Simulator - definition and scope
+Wi-Fi Rogue AP Detection Simulator - inputs and outputs
+Wi-Fi Rogue AP Detection Simulator - core algorithm
+Wi-Fi Rogue AP Detection Simulator - data structures
+Wi-Fi Rogue AP Detection Simulator - interfaces and protocols
+Wi-Fi Rogue AP Detection Simulator - deterministic test
+Wi-Fi Rogue AP Detection Simulator - works-or-not criterion
+Wi-Fi Rogue AP Detection Simulator - substitute simulator
+Wi-Fi Rogue AP Detection Simulator - benchmark against plain baseline
+Wi-Fi Rogue AP Detection Simulator - failure modes
+Wi-Fi Rogue AP Detection Simulator - safety and boundaries
+Wi-Fi Rogue AP Detection Simulator - accessibility plain version
+Wi-Fi Rogue AP Detection Simulator - privacy design
+Wi-Fi Rogue AP Detection Simulator - provenance and Signature ID
+Wi-Fi Rogue AP Detection Simulator - generator option space
+Wi-Fi Rogue AP Detection Simulator - website and AI behavior
+Wi-Fi Rogue AP Detection Simulator - calculator design
+Wi-Fi Rogue AP Detection Simulator - patent/spec draft points
+Wi-Fi Rogue AP Detection Simulator - gap evidence in manifest
+Wi-Fi Rogue AP Detection Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

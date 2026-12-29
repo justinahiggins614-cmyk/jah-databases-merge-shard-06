@@ -1,0 +1,24 @@
+Wifi Sms Portal Simulator — Signature database
+20 stored records
+Wi-Fi SMS Portal Simulator - definition and scope
+Wi-Fi SMS Portal Simulator - inputs and outputs
+Wi-Fi SMS Portal Simulator - core algorithm
+Wi-Fi SMS Portal Simulator - data structures
+Wi-Fi SMS Portal Simulator - interfaces and protocols
+Wi-Fi SMS Portal Simulator - deterministic test
+Wi-Fi SMS Portal Simulator - works-or-not criterion
+Wi-Fi SMS Portal Simulator - substitute simulator
+Wi-Fi SMS Portal Simulator - benchmark against plain baseline
+Wi-Fi SMS Portal Simulator - failure modes
+Wi-Fi SMS Portal Simulator - safety and boundaries
+Wi-Fi SMS Portal Simulator - accessibility plain version
+Wi-Fi SMS Portal Simulator - privacy design
+Wi-Fi SMS Portal Simulator - provenance and Signature ID
+Wi-Fi SMS Portal Simulator - generator option space
+Wi-Fi SMS Portal Simulator - website and AI behavior
+Wi-Fi SMS Portal Simulator - calculator design
+Wi-Fi SMS Portal Simulator - patent/spec draft points
+Wi-Fi SMS Portal Simulator - gap evidence in manifest
+Wi-Fi SMS Portal Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

@@ -1,0 +1,7 @@
+Wifi Mac Filtering Simulator
+Package: all-types
+generated design study, labeled generated; synthetic records only
+Public database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2287-wifi-mac-filtering-simulator/
+Signature database: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/db/all-types-2287-wifi-mac-filtering-simulator-signature/
+Generator: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/gen/all-types-2287-wifi-mac-filtering-simulator/
+Works by Anonymous of Peace. Free to use, no payment needed.

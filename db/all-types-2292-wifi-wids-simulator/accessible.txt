@@ -1,0 +1,24 @@
+Wifi Wids Simulator — public database
+20 stored records
+Wi-Fi WIDS Simulator - definition and scope
+Wi-Fi WIDS Simulator - inputs and outputs
+Wi-Fi WIDS Simulator - core algorithm
+Wi-Fi WIDS Simulator - data structures
+Wi-Fi WIDS Simulator - interfaces and protocols
+Wi-Fi WIDS Simulator - deterministic test
+Wi-Fi WIDS Simulator - works-or-not criterion
+Wi-Fi WIDS Simulator - substitute simulator
+Wi-Fi WIDS Simulator - benchmark against plain baseline
+Wi-Fi WIDS Simulator - failure modes
+Wi-Fi WIDS Simulator - safety and boundaries
+Wi-Fi WIDS Simulator - accessibility plain version
+Wi-Fi WIDS Simulator - privacy design
+Wi-Fi WIDS Simulator - provenance and Signature ID
+Wi-Fi WIDS Simulator - generator option space
+Wi-Fi WIDS Simulator - website and AI behavior
+Wi-Fi WIDS Simulator - calculator design
+Wi-Fi WIDS Simulator - patent/spec draft points
+Wi-Fi WIDS Simulator - gap evidence in manifest
+Wi-Fi WIDS Simulator - hourly expansion next step
+Records JSON: https://justinahiggins614-cmyk.github.io/jah-databases-merge-shard-06/data/shard-001.json
+Works by Anonymous of Peace. Free to use, no payment needed.

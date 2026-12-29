@@ -1,0 +1,8 @@
+{
+ "name": "Wifi Client Isolation Simulator public",
+ "short_name": "all-types-2298-wifi-client-isolation-sim",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#071a3a",
+ "theme_color": "#0b2f66"
+}
